@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Arzymat Portfolio Book</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="book-container">
+      <div class="book">
+        <!-- ГЛАВНАЯ -->
+
+        <div class="book-page page-left active">
+          <div class="front-content">
+            <div class="profile-box">
+              <img src="assets/avatar.jpg" alt="Arzymat" class="avatar" />
+
+              <h1>Arzymat D</h1>
+
+              <p class="subtitle">Web Developer</p>
+            </div>
+
+            <p class="bio">
+              Hi, I'm Arzymat. I create modern responsive websites, UI/UX
+              interfaces and full-stack (BaaS) applications.
+            </p>
+
+            <div class="actions">
+              <!-- <button class="btn-blue">Download CV</button> -->
+
+              <a
+                href="/files/CV_Arzymat_Web_Developer.pdf.pdf"
+                download
+                class="btn-blue"
+                >Download CV</a
+              >
+
+              <!-- <button class="btn-outline">Contact Me</button> -->
+
+              <a
+                href="https://t.me/DjAE000"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-outline"
+                >Contact Me</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- ЛИСТ 1 -->
+
+        <div class="book-page turn" id="turn-1">
+          <!-- СТРАНИЦА 1 -->
+
+          <div class="page-side front-page">
+            <h2 class="section-title">My Services</h2>
+
+            <div class="services-grid">
+              <div class="service-card">
+                <div class="service-icon">&lt;/&gt;</div>
+
+                <h3>Web Development</h3>
+
+                <p>Modern responsive websites and web apps.</p>
+
+                <!-- <button class="btn-service">Read More</button> -->
+              </div>
+
+              <div class="service-card">
+                <div class="service-icon">✏️</div>
+
+                <h3>Creative Design</h3>
+
+                <p>UI/UX design and creative layouts.</p>
+
+                <!-- <button class="btn-service">Read More</button> -->
+              </div>
+
+              <div class="service-card">
+                <div class="service-icon">📊</div>
+
+                <h3>Marketing</h3>
+
+                <p>Digital marketing and strategy.</p>
+
+                <!-- <button class="btn-service">Read More</button> -->
+              </div>
+
+              <div class="service-card">
+                <div class="service-icon">🔍</div>
+
+                <h3>SEO</h3>
+
+                <p>Search optimization and analytics.</p>
+
+                <!-- <button class="btn-service">Read More</button> -->
+              </div>
+            </div>
+
+            <span class="page-number"> 1 </span>
+
+            <button class="nav-arrow" onclick="nextPage()">&gt;</button>
+          </div>
+
+          <!-- СТРАНИЦА 2 -->
+
+          <div class="page-side back-page">
+            <h2 class="section-title">My Skills</h2>
+
+            <div class="skills-container">
+              <div class="skills-category">
+                <h3>Front-End</h3>
+
+                <div class="skills-grid">
+                  <div class="skill-item">HTML</div>
+
+                  <div class="skill-item">CSS</div>
+
+                  <div class="skill-item">JavaScript</div>
+
+                  <div class="skill-item">React</div>
+
+                  <div class="skill-item">Next JS</div>
+                </div>
+              </div>
+
+              <div class="skills-category">
+                <h3>Back-End (BaaS)</h3>
+
+                <div class="skills-grid">
+                  <div class="skill-item">FireBase</div>
+
+                  <div class="skill-item">SupeBase</div>
+
+                  <!-- <div class="skill-item">PHP</div> -->
+                </div>
+              </div>
+            </div>
+
+            <span class="page-number"> 2 </span>
+
+            <button class="nav-arrow left" onclick="prevPage()">&lt;</button>
+          </div>
+        </div>
+
+        <!-- ЛИСТ 2 -->
+
+        <div class="book-page turn" id="turn-2">
+          <!-- СТРАНИЦА 3 -->
+
+          <div class="page-side front-page">
+            <h2 class="section-title">Latest Project</h2>
+
+            <div class="project-card">
+              <div class="project-img-box">
+                <img
+                  src="assets/project-preview.jpg"
+                  alt="Project"
+                  class="project-img"
+                />
+              </div>
+
+              <div class="project-header">
+                <h3>Birsom.space</h3>
+
+                <a
+                  href="https://birsom.space"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="live-link"
+                >
+                  birsom ↗
+                </a>
+
+                <!-- <a href="#" class="live-link"> Live Preview ↗ </a> -->
+              </div>
+
+              <p class="tech-used">
+                <strong> Tech Used: </strong>
+
+                HTML, CSS, JavaScript, React, Typescript, Next JS, Tailwind,
+                Supebase , PostgreSQL
+              </p>
+
+              <div class="project-actions">
+                <a
+                  href="https://github.com/arzusharzush0-netizen?tab=repositories"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-blue github-btn"
+                >
+                  <i class="fa-brands fa-github"></i>
+                  GitHub
+                </a>
+
+                <!-- <button class="btn-outline">More</button> -->
+              </div>
+            </div>
+
+            <span class="page-number"> 3 </span>
+
+            <button class="nav-arrow" onclick="nextPage()">&gt;</button>
+          </div>
+
+          <!-- СТРАНИЦА 4 -->
+
+          <div class="page-side back-page">
+            <h2 class="section-title">Contact Me!</h2>
+
+            <form class="contact-form" id="whatsapp-form">
+              <div class="form-group">
+                <input type="text" id="name" placeholder="Full Name" required />
+              </div>
+
+              <div class="form-group">
+                <input
+                  type="email"
+                  id="email"
+                  placeholder="Email Address"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <textarea
+                  id="message"
+                  placeholder="Your Message"
+                  rows="5"
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn-blue send-btn">
+                Send Message
+              </button>
+            </form>
+            <!-- </div> -->
+
+            <span class="page-number"> 4 </span>
+
+            <button class="nav-arrow left" onclick="prevPage()">&lt;</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
